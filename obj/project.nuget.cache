@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "MSciSey5/zk=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Viktor\\Desktop\\GitHubUser\\GitHubUser.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Viktor\\.nuget\\packages\\restsharp\\112.1.0\\restsharp.112.1.0.nupkg.sha512"
+  ],
+  "logs": []
+}
